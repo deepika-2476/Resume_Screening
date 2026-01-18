@@ -1,0 +1,2 @@
+We are looking for a Python developer with experience in NLP, Machine Learning,
+spaCy, scikit-learn, data analysis, and automation.
